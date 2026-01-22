@@ -8,7 +8,7 @@ interface LayoutProps {
 
 export function Layout({ children }: LayoutProps) {
     return (
-        <div style={{ minHeight: '100vh', paddingBottom: '8rem', paddingTop: '2rem' }}>
+        <div style={{ minHeight: '100vh', paddingBottom: '6rem', paddingTop: '1rem' }}>
             <Navbar />
             <main className="container">
                 <motion.div

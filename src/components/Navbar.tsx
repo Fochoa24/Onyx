@@ -19,21 +19,24 @@ export function Navbar() {
             className="navbar"
             style={{
                 position: 'fixed',
-                bottom: '2rem', // Moved to bottom
-                left: '38%',
-                transform: 'translateX(-50%)',
-                width: '90%',
-                maxWidth: '400px', // Smaller width looks better at bottom
-                background: 'rgba(24, 24, 27, 0.8)', // Slightly more opaque
-                backdropFilter: 'blur(16px)', // Higher blur
-                border: '1px solid rgba(255, 255, 255, 0.08)',
-                borderRadius: 'var(--radius-full)',
-                padding: '0.75rem 1.5rem',
+                bottom: 0,
+                left: 0,
+                right: 0,
+                width: '100%',
+                maxWidth: '100vw',
+                background: 'rgba(9, 9, 11, 0.85)', // Darker background for contrast
+                backdropFilter: 'blur(20px)',
+                borderTop: '1px solid rgba(255, 255, 255, 0.08)', // Only top border
+                borderBottom: 'none',
+                borderLeft: 'none',
+                borderRight: 'none',
+                borderRadius: '0', // No radius for bottom bar
+                padding: '0.75rem 1.5rem calc(0.75rem + env(safe-area-inset-bottom)) 1.5rem', // Safe area for iOS
                 zIndex: 100,
                 display: 'flex',
                 justifyContent: 'space-between',
                 alignItems: 'center',
-                boxShadow: '0 8px 32px rgba(0, 0, 0, 0.4)',
+                boxShadow: '0 -4px 20px rgba(0, 0, 0, 0.4)', // Shadow upwards
             }}
         >
             {navItems.map((item) => {
